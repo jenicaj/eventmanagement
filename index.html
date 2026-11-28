@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<head>
+	<title>Event Manager</title>
+	<style>
+		body { font-family: Arial, sans-serif; max-width: 760px; margin: 35px auto; padding: 0 16px; background: #f4f6fb; color: #222; }
+		h1 { color: #4338ca; }
+		form, .event { background: white; padding: 18px; border-radius: 8px; margin-bottom: 16px; box-shadow: 0 2px 8px #0001; }
+		label { display: block; margin: 12px 0; font-weight: bold; }
+		input, textarea { display: block; width: 100%; padding: 9px; margin-top: 5px; border: 1px solid #bbb; border-radius: 4px; box-sizing: border-box; font: inherit; }
+		button { padding: 9px 14px; border: 0; border-radius: 4px; background: #4338ca; color: white; cursor: pointer; }
+		button.delete { background: #c62828; }
+		.event p { margin: 7px 0; }
+		.muted { color: #666; }
+	</style>
+</head>
+<body>
+	<h1>Event Manager</h1>
+	<form id="eventForm">
+		<label>Event name
+			<input id="name" type="text" required placeholder="Birthday party">
+		</label>
+		<label>Date
+			<input id="date" type="date" required>
+		</label>
+		<label>Location
+			<input id="location" type="text" required placeholder="Community hall">
+		</label>
+		<label>Description (optional)
+			<textarea id="description" rows="3" placeholder="Event details"></textarea>
+		</label>
+		<button type="submit">Add Event</button>
+	</form>
+
+	<h2>Events</h2>
+	<div id="events" aria-live="polite"></div>
+</body>
+</html>
